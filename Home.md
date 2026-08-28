@@ -149,7 +149,7 @@ ARTHASETU 2.0 introduces **4 composite indices** that transform alternative data
 
 - **Issues:** [GitHub Issues](https://github.com/Apumukherjee819/Underbanked-and-Financial-Inclusion---ARTHASETU-2.0-/issues)
 - **Security:** [Security Policy](https://github.com/Apumukherjee819/Underbanked-and-Financial-Inclusion---ARTHASETU-2.0-/blob/main/SECURITY.md)
-- **Email:** security@arthasetu.in
+- **Email:** arpanmukherjee0710@gmail.com
 
 ---
 
